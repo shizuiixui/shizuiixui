@@ -1,11 +1,15 @@
 <div align="center">
-  <img src="./assets/header.svg" alt="Kyran Gabriel — Mobile Apps Designed to Feel Right" width="100%" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/header-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/header-light.svg" />
+    <img src="./assets/header-dark.svg" alt="Kyran Gabriel — Mobile Apps Designed to Feel Right" width="100%" />
+  </picture>
 </div>
 
 <br />
 
 <div align="center">
-  <a href="https://kyran-dev.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-3b66ff?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
+  <a href="YOUR_PORTFOLIO_URL"><img src="https://img.shields.io/badge/Portfolio-3b66ff?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
   <a href="https://www.linkedin.com/in/kyran-gabriel-josafat-37a1432a1/"><img src="https://img.shields.io/badge/LinkedIn-161d30?style=for-the-badge&logo=linkedin&logoColor=f3f1eb" alt="LinkedIn" /></a>
   <a href="https://dribbble.com/shizuii"><img src="https://img.shields.io/badge/Dribbble-eb5244?style=for-the-badge&logo=dribbble&logoColor=white" alt="Dribbble" /></a>
   <a href="mailto:kyjosafat02@gmail.com"><img src="https://img.shields.io/badge/Email%20Me-f2cc59?style=for-the-badge&logo=gmail&logoColor=111420" alt="Email" /></a>
@@ -21,12 +25,32 @@ I'm **Kyran Gabriel E. Josafat**, a 4th-year Information Technology student at *
 
 ### `02 / SELECTED WORK`
 
-| Project | What it does | Stack | Link |
-| :--- | :--- | :--- | :--- |
-| **Turno** | Shared living hub with auto-rotating chores & restock radar | `MERN` · `Tailwind` · `Figma` | [Live Site ↗](https://turno-hub.vercel.app/) |
-| **AuriSign** | Gamified sign language learning app with daily streaks | `Flutter` · `WebView` · `Figma` | [Download APK ↓](https://github.com/shizuiixui/auri_sign/releases/download/v1.0.0/AuriSign.apk) |
-| **NudgeRX** | AI medication companion with smart camera schedule logging | `Flutter` · `Supabase` · `AI` | [Download APK ↓](https://drive.google.com/uc?export=download&id=1eSI7M7hLI7i3gTGaujVn4WX0V_OfpVWt) |
-| **Bytes & Bites** | Offline-first personal finance & reactive stock tracker | `Flutter` · `Hive` · `Figma` | [Download APK ↓](https://github.com/shizuiixui/Bytes-Bites/releases/latest/download/Bytes.Bites.apk) |
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <strong>Turno</strong> &nbsp;·&nbsp; <a href="https://turno-hub.vercel.app/">Live Site ↗</a><br />
+      <sub>Shared living hub with auto-rotating chores, restock radar &amp; roommate fridge board.</sub><br /><br />
+      <code>MERN</code> · <code>Tailwind</code> · <code>Figma</code>
+    </td>
+    <td width="50%" valign="top">
+      <strong>AuriSign</strong> &nbsp;·&nbsp; <a href="https://github.com/shizuiixui/auri_sign/releases/download/v1.0.0/AuriSign.apk">Download APK ↓</a><br />
+      <sub>Gamified sign language learning platform with interactive lessons &amp; daily streaks.</sub><br /><br />
+      <code>Flutter</code> · <code>WebView</code> · <code>Figma</code>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <strong>NudgeRX</strong> &nbsp;·&nbsp; <a href="https://drive.google.com/uc?export=download&id=1eSI7M7hLI7i3gTGaujVn4WX0V_OfpVWt">Download APK ↓</a><br />
+      <sub>AI-powered medication companion with smart camera-based schedule logging.</sub><br /><br />
+      <code>Flutter</code> · <code>Supabase</code> · <code>AI</code>
+    </td>
+    <td width="50%" valign="top">
+      <strong>Bytes &amp; Bites</strong> &nbsp;·&nbsp; <a href="https://github.com/shizuiixui/Bytes-Bites/releases/latest/download/Bytes.Bites.apk">Download APK ↓</a><br />
+      <sub>Offline-first personal finance &amp; reactive stock monitoring ecosystem.</sub><br /><br />
+      <code>Flutter</code> · <code>Hive</code> · <code>Figma</code>
+    </td>
+  </tr>
+</table>
 
 ---
 
@@ -64,10 +88,32 @@ I'm **Kyran Gabriel E. Josafat**, a 4th-year Information Technology student at *
 
 <div align="left">
   <a href="https://git.io/streak-stats">
-    <img src="https://streak-stats.demolab.com?user=shizuiixui&background=0e1320&border=2a3657&stroke=2a3657&ring=3b66ff&fire=eb5244&currStreakNum=f2cc59&sideNums=f3f1eb&currStreakLabel=3b66ff&sideLabels=95a0ba&dates=647191&border_radius=12&cache_bust=2" alt="GitHub Streak" />
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=shizuiixui&background=0e1320&border=2a3657&stroke=2a3657&ring=3b66ff&fire=eb5244&currStreakNum=f2cc59&sideNums=f3f1eb&currStreakLabel=3b66ff&sideLabels=95a0ba&dates=647191&border_radius=12&cache_bust=2" />
+      <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com?user=shizuiixui&background=f5f4f0&border=cfcbc0&stroke=cfcbc0&ring=2952e3&fire=df4739&currStreakNum=2952e3&sideNums=101526&currStreakLabel=2952e3&sideLabels=525c75&dates=7f89a3&border_radius=12&cache_bust=2" />
+      <img src="https://streak-stats.demolab.com?user=shizuiixui&background=0e1320&border=2a3657&stroke=2a3657&ring=3b66ff&fire=eb5244&currStreakNum=f2cc59&sideNums=f3f1eb&currStreakLabel=3b66ff&sideLabels=95a0ba&dates=647191&border_radius=12&cache_bust=2" alt="GitHub Streak" />
+    </picture>
   </a>
 </div>
 
 <br />
 
-<img src="https://raw.githubusercontent.com/czl9707/gh-space-shooter/main/example.gif" alt="Space shooter contribution graph" />
+<div align="left">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=shizuiixui&bg_color=0e1320&color=95a0ba&line=3b66ff&point=f2cc59&area=true&area_color=3b66ff&hide_border=false&radius=12" />
+    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=shizuiixui&bg_color=f5f4f0&color=525c75&line=2952e3&point=df4739&area=true&area_color=2952e3&hide_border=false&radius=12" />
+    <img src="https://github-readme-activity-graph.vercel.app/graph?username=shizuiixui&bg_color=0e1320&color=95a0ba&line=3b66ff&point=f2cc59&area=true&area_color=3b66ff&hide_border=false&radius=12" alt="Kyran's GitHub Activity Graph" />
+  </picture>
+</div>
+
+<br />
+
+<div align="center">
+  <a href="mailto:kyjosafat02@gmail.com">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/footer-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/footer-light.svg" />
+      <img src="./assets/footer-dark.svg" alt="Let's work together — kyjosafat02@gmail.com" width="100%" />
+    </picture>
+  </a>
+</div>
