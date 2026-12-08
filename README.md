@@ -1,48 +1,73 @@
 <div align="center">
-    <img src="https://raw.githubusercontent.com/Niefee/niefee/master/assets/fly.webp" height="120px">
+  <img src="./assets/header.svg" alt="Kyran Gabriel — Mobile Apps Designed to Feel Right" width="100%" />
 </div>
 
-###  About Me
-Hi! I am **Kyran Gabriel E. Josafat**, an **Aspiring UI/UX Designer & Full Stack Mobile Developer**. I am constantly exploring new ideas, improving user experiences, and learning new technologies to sharpen my skills, while creating projects that make technology more helpful and enjoyable to use. I aim to create apps that not only work well but also bring people simple joy and convenience.
+<br />
 
-###  What I'm Working On
-- Building Mobile Apps using **Flutter**
-- Diving into backend development with **Node.js, MongoDb, and Supabase**
-- Improving UI/UX consistency in real projects
+<div align="center">
+  <a href="https://kyran-dev.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-3b66ff?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
+  <a href="https://www.linkedin.com/in/kyran-gabriel-josafat-37a1432a1/"><img src="https://img.shields.io/badge/LinkedIn-161d30?style=for-the-badge&logo=linkedin&logoColor=f3f1eb" alt="LinkedIn" /></a>
+  <a href="https://dribbble.com/shizuii"><img src="https://img.shields.io/badge/Dribbble-eb5244?style=for-the-badge&logo=dribbble&logoColor=white" alt="Dribbble" /></a>
+  <a href="mailto:kyjosafat02@gmail.com"><img src="https://img.shields.io/badge/Email%20Me-f2cc59?style=for-the-badge&logo=gmail&logoColor=111420" alt="Email" /></a>
+</div>
 
-###  What I'm Learning
-- Flutter Mobile Development
-- Back-end Development
-- UI/UX Consistency and Responsive Design
+---
 
-###  Tools & Technologies
-Currently using and learning:
+### `01 / ABOUT`
 
-<p align="left">
+I'm **Kyran Gabriel E. Josafat**, a 4th-year Information Technology student at **PHINMA–University of Pangasinan**. I care a lot about how software feels in people's hands—designing clean interfaces in **Figma** and building them end-to-end with **Flutter** and **React** to solve real, everyday problems.
 
-  <a href="https://flutter.dev" target="_blank" rel="noreferrer"><img src="https://www.vectorlogo.zone/logos/flutterio/flutterio-icon.svg" alt="Flutter" height="45" /></a>&nbsp;&nbsp;
-  <a href="https://supabase.com/" target="_blank" rel="noreferrer"><img src="https://www.vectorlogo.zone/logos/supabase/supabase-icon.svg" alt="Supabase" height="45" /></a>&nbsp;&nbsp;
-  <a href="https://nodejs.org/en" target="_blank" rel="noreferrer"><img src="https://www.vectorlogo.zone/logos/nodejs/nodejs-icon.svg" alt="Node.js" height="45" /></a>&nbsp;&nbsp;
-  <a href="https://expressjs.com/" target="_blank" rel="noreferrer"><img src="https://www.vectorlogo.zone/logos/expressjs/expressjs-ar21~bgwhite.svg" alt="Express.js" height="45" /></a>&nbsp;&nbsp;
-  <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"><img src="https://www.vectorlogo.zone/logos/mongodb/mongodb-icon.svg" alt="MongoDB" height="45" /></a>&nbsp;&nbsp;
-  <a href="https://www.usebruno.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/hfg-gmuend/openmoji/master/color/svg/1F436.svg" alt="Bruno" height="45" /></a>&nbsp;&nbsp;
-  <a href="https://www.figma.com/" target="_blank" rel="noreferrer"><img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="Figma" height="45" /></a>
-  
-  
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="HTML5" height="45" />&nbsp;&nbsp;
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="CSS" height="45" />&nbsp;&nbsp;
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="JavaScript" height="45" />&nbsp;&nbsp;
-  <img src="https://www.vectorlogo.zone/logos/w3c_xml/w3c_xml-ar21~bgwhite.svg" alt="XML" height="45" />&nbsp;&nbsp;
-  <a href="https://git-scm.com/" target="_blank" rel="noreferrer"><img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="Git" height="45" /></a>&nbsp;&nbsp;
-  <a href="https://unity.com/" target="_blank" rel="noreferrer"><img src="https://www.vectorlogo.zone/logos/unity3d/unity3d-icon.svg" alt="Unity" height="45" /></a>&nbsp;&nbsp;
-  <a href="https://www.canva.com/" target="_blank" rel="noreferrer"><img src="https://www.vectorlogo.zone/logos/canva/canva-icon.svg" alt="Canva" height="45" /></a>
+---
+
+### `02 / SELECTED WORK`
+
+| Project | What it does | Stack | Link |
+| :--- | :--- | :--- | :--- |
+| **Turno** | Shared living hub with auto-rotating chores & restock radar | `MERN` · `Tailwind` · `Figma` | [Live Site ↗](https://turno-hub.vercel.app/) |
+| **AuriSign** | Gamified sign language learning app with daily streaks | `Flutter` · `WebView` · `Figma` | [Download APK ↓](https://github.com/shizuiixui/auri_sign/releases/download/v1.0.0/AuriSign.apk) |
+| **NudgeRX** | AI medication companion with smart camera schedule logging | `Flutter` · `Supabase` · `AI` | [Download APK ↓](https://drive.google.com/uc?export=download&id=1eSI7M7hLI7i3gTGaujVn4WX0V_OfpVWt) |
+| **Bytes & Bites** | Offline-first personal finance & reactive stock tracker | `Flutter` · `Hive` · `Figma` | [Download APK ↓](https://github.com/shizuiixui/Bytes-Bites/releases/latest/download/Bytes.Bites.apk) |
+
+---
+
+### `03 / TOOLKIT`
+
+**Mobile**
+<p>
+  <img src="https://img.shields.io/badge/Flutter-027DFD?style=for-the-badge&logo=flutter&logoColor=white" alt="Flutter" />
+  <img src="https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white" alt="Dart" />
+  <img src="https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white" alt="Kotlin" />
+  <img src="https://img.shields.io/badge/Hive-E8B931?style=for-the-badge&logo=hive&logoColor=111420" alt="Hive" />
 </p>
 
-###  GitHub Stats:
+**UI/UX & Web**
+<p>
+  <img src="https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white" alt="Figma" />
+  <img src="https://img.shields.io/badge/React-087EA4?style=for-the-badge&logo=react&logoColor=white" alt="React" />
+  <img src="https://img.shields.io/badge/Tailwind%20CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=0b1920" alt="Tailwind CSS" />
+  <img src="https://img.shields.io/badge/JavaScript-F0DB4F?style=for-the-badge&logo=javascript&logoColor=111420" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/Canva-00C4CC?style=for-the-badge&logo=canva&logoColor=0b1920" alt="Canva" />
+</p>
+
+**Backend & Workflow**
+<p>
+  <img src="https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=0d1912" alt="Supabase" />
+  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL" />
+  <img src="https://img.shields.io/badge/Node.js-5FA04E?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js" />
+  <img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white" alt="MongoDB" />
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
+</p>
+
+---
+
+### `04 / GITHUB ACTIVITY`
 
 <div align="left">
-
-  [![GitHub Streak](https://streak-stats.demolab.com?user=shizuiixui&theme=dark&hide_border=true&border_radius=8&cache_bust=1)](https://git.io/streak-stats)
+  <a href="https://git.io/streak-stats">
+    <img src="https://streak-stats.demolab.com?user=shizuiixui&background=0e1320&border=2a3657&stroke=2a3657&ring=3b66ff&fire=eb5244&currStreakNum=f2cc59&sideNums=f3f1eb&currStreakLabel=3b66ff&sideLabels=95a0ba&dates=647191&border_radius=12&cache_bust=2" alt="GitHub Streak" />
+  </a>
 </div>
 
-  <img src="https://raw.githubusercontent.com/czl9707/gh-space-shooter/main/example.gif" alt="Space shooter contribution graph" />
+<br />
+
+<img src="https://raw.githubusercontent.com/czl9707/gh-space-shooter/main/example.gif" alt="Space shooter contribution graph" />
