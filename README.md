@@ -9,7 +9,7 @@
 <br />
 
 <div align="center">
-  <a href="YOUR_PORTFOLIO_URL"><img src="https://img.shields.io/badge/Portfolio-3b66ff?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
+  <a href="https://kyran-dev.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-3b66ff?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
   <a href="https://www.linkedin.com/in/kyran-gabriel-josafat-37a1432a1/"><img src="https://img.shields.io/badge/LinkedIn-161d30?style=for-the-badge&logo=linkedin&logoColor=f3f1eb" alt="LinkedIn" /></a>
   <a href="https://dribbble.com/shizuii"><img src="https://img.shields.io/badge/Dribbble-eb5244?style=for-the-badge&logo=dribbble&logoColor=white" alt="Dribbble" /></a>
   <a href="mailto:kyjosafat02@gmail.com"><img src="https://img.shields.io/badge/Email%20Me-f2cc59?style=for-the-badge&logo=gmail&logoColor=111420" alt="Email" /></a>
@@ -28,23 +28,30 @@ I'm **Kyran Gabriel E. Josafat**, a 4th-year Information Technology student at *
 <table>
   <tr>
     <td width="50%" valign="top">
+      <strong>Larga</strong> &nbsp;·&nbsp; <code>Soon</code><br />
+      <sub>AI travel-time, crowd &amp; Victory Liner trip forecaster for Pangasinan ↔ Metro Manila commuters with SHAP explanations.</sub><br /><br />
+      <code>Python</code> · <code>FastAPI</code> · <code>LightGBM</code> · <code>React</code>
+    </td>
+    <td width="50%" valign="top">
       <strong>Turno</strong> &nbsp;·&nbsp; <a href="https://turno-hub.vercel.app/">Live Site ↗</a><br />
       <sub>Shared living hub with auto-rotating chores, restock radar &amp; roommate fridge board.</sub><br /><br />
       <code>MERN</code> · <code>Tailwind</code> · <code>Figma</code>
     </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
       <strong>AuriSign</strong> &nbsp;·&nbsp; <a href="https://github.com/shizuiixui/auri_sign/releases/download/v1.0.0/AuriSign.apk">Download APK ↓</a><br />
       <sub>Gamified sign language learning platform with interactive lessons &amp; daily streaks.</sub><br /><br />
       <code>Flutter</code> · <code>WebView</code> · <code>Figma</code>
     </td>
-  </tr>
-  <tr>
     <td width="50%" valign="top">
       <strong>NudgeRX</strong> &nbsp;·&nbsp; <a href="https://drive.google.com/uc?export=download&id=1eSI7M7hLI7i3gTGaujVn4WX0V_OfpVWt">Download APK ↓</a><br />
       <sub>AI-powered medication companion with smart camera-based schedule logging.</sub><br /><br />
       <code>Flutter</code> · <code>Supabase</code> · <code>AI</code>
     </td>
-    <td width="50%" valign="top">
+  </tr>
+  <tr>
+    <td colspan="2" valign="top">
       <strong>Bytes &amp; Bites</strong> &nbsp;·&nbsp; <a href="https://github.com/shizuiixui/Bytes-Bites/releases/latest/download/Bytes.Bites.apk">Download APK ↓</a><br />
       <sub>Offline-first personal finance &amp; reactive stock monitoring ecosystem.</sub><br /><br />
       <code>Flutter</code> · <code>Hive</code> · <code>Figma</code>
@@ -61,7 +68,6 @@ I'm **Kyran Gabriel E. Josafat**, a 4th-year Information Technology student at *
   <img src="https://img.shields.io/badge/Flutter-027DFD?style=for-the-badge&logo=flutter&logoColor=white" alt="Flutter" />
   <img src="https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white" alt="Dart" />
   <img src="https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white" alt="Kotlin" />
-  <img src="https://img.shields.io/badge/Hive-E8B931?style=for-the-badge&logo=hive&logoColor=111420" alt="Hive" />
 </p>
 
 **UI/UX & Web**
@@ -79,6 +85,7 @@ I'm **Kyran Gabriel E. Josafat**, a 4th-year Information Technology student at *
   <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL" />
   <img src="https://img.shields.io/badge/Node.js-5FA04E?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js" />
   <img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white" alt="MongoDB" />
+  <img src="https://img.shields.io/badge/Hive-E8B931?style=for-the-badge&logo=hive&logoColor=111420" alt="Hive" />
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
 </p>
 
