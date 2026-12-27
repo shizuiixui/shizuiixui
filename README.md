@@ -28,7 +28,7 @@ I'm **Kyran Gabriel E. Josafat**, a 4th-year Information Technology student at *
 <table>
   <tr>
     <td width="50%" valign="top">
-      <strong>Larga</strong> &nbsp;·&nbsp; <code>Soon</code><br />
+      <strong>Larga</strong> &nbsp;·&nbsp; <a href="https://larga-ph.vercel.app/">Live Site ↗</a><br />
       <sub>AI travel-time, crowd &amp; Victory Liner trip forecaster for Pangasinan ↔ Metro Manila commuters with SHAP explanations.</sub><br /><br />
       <code>Python</code> · <code>FastAPI</code> · <code>LightGBM</code> · <code>React</code>
     </td>
